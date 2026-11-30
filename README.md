@@ -116,7 +116,7 @@ jupyter notebook
 
 **Shyam Sitapara**
 
-Linkedin: (www.linkedin.com/in/shyam-sitapara)
+Linkedin: www.linkedin.com/in/shyam-sitapara
 
 ---
 
