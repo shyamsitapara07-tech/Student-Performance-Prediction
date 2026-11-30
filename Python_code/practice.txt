@@ -1,2 +1,0 @@
-This is my Git branch practice.
-Learning team collaboration with Git and GitHub.
